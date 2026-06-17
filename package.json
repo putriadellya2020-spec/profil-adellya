@@ -1,0 +1,12 @@
+{
+  "name": "profil-adelleee",
+  "version": "1.0.0",
+  "description": "CV / Profil Pribadi Adelleee",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
